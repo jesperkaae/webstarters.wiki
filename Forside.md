@@ -4,7 +4,7 @@ SEO:
 [SEO](https://webstarters.dk/seo/)
 
 Lær mere omkring Adwords:
-[Adwords](https://webstarters.dk/google-adwords/)
+[Adwords Annoncering](https://webstarters.dk/google-adwords/)
 
 Lær mere omkring Facebook Annoncering:
 [Facebook Annoncering](https://webstarters.dk/facebook-annoncering/)
