@@ -3,16 +3,16 @@ Du kan læse mere omkring [Webstarters](https://webstarters.dk/) services her:
 SEO:
 [SEO](https://webstarters.dk/seo/)
 
-Adwords:
+Lær mere omkring Adwords:
 [Adwords](https://webstarters.dk/google-adwords/)
 
-Facebook Annoncering:
-[Facebook](https://webstarters.dk/facebook-annoncering/)
+Lær mere omkring Facebook Annoncering:
+[Facebook Annoncering](https://webstarters.dk/facebook-annoncering/)
 
-Webshop:
+Lær mere omkring Webshop:
 [Webshop](https://webstarters.dk/webshop/)
 
-Hjemmeside:
+Lær mere omkring Hjemmeside:
 [Hjemmeside](https://webstarters.dk/hjemmeside/)
 
 Denne profil bliver brugt til at udvikle i lukket og åbne miljøer
